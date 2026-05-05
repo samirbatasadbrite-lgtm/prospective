@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+html::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+  font-family: monospace;
+  opacity: 0.6;
+  background: rebeccapurple;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+#topbar{
+  background-color: #082a4a;font-size: 13px;
+}
+body{
+  font-family: ROBOTO;
+}
+header .nav-link{
+  font-size: 15px;
+  padding: 8px 16px;
+}
+h1{
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 70px;
+}
+p{
+  font-size: 16px;
+  line-height: 24px;
+}
+
+#service1{
+  background: linear-gradient(to right, #5A154A, #922278);
+}
+#service2{
+  background: linear-gradient(to right, #A13172, #C33E8B);
+}
+#service3{
+  background: linear-gradient(to right, #E73056, #E95038);
+}
+#service4{
+  background: linear-gradient(to right, #F28A19, #F9B107);
+}
+#service5{
+  background: linear-gradient(to right, #77AC43, #94CA5F);
+}
+#service6{
+  background: linear-gradient(to right, #235683, #048FA3);
+}
+#service7{
+  background: linear-gradient(to right, #48B2BC, #95D0D3);
+}
+#service8{
+  background: linear-gradient(to right, #279A96, #2EAEA9);
+}
